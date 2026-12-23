@@ -1,6 +1,6 @@
-# Fahim Assistant V7 — Modular Android Assistant
+# Fahim Assistant V8 — Modular Android Assistant
 
-Version 7.0 source release. This repository contains a native Kotlin/Jetpack Compose Android app, a modular Android codebase, and a separate FastAPI gateway.
+Version 8.0 source release. This repository contains a native Kotlin/Jetpack Compose Android app, a modular Android codebase, and a separate FastAPI gateway.
 
 ## Project structure
 

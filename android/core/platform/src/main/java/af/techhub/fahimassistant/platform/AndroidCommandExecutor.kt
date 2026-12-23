@@ -3,6 +3,7 @@ package af.techhub.fahimassistant.platform
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
+import android.provider.Settings
 import af.techhub.fahimassistant.domain.*
 
 class AndroidCommandExecutor(private val context: Context) {
@@ -25,7 +26,7 @@ class AndroidCommandExecutor(private val context: Context) {
                 }
             }
             IntentKind.OPEN_SETTINGS -> {
-                runCatching { context.startActivity(Intent(Intent.ACTION_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
+                runCatching { context.startActivity(Intent(Settings.ACTION_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
                     .fold({ CommandOutcome("تنظیمات باز شد.", true) }, { CommandOutcome("تنظیمات باز نشد.", false) })
             }
             else -> CommandOutcome("این نوع عملیات هنوز به اجراکننده وصل نشده است.", false)

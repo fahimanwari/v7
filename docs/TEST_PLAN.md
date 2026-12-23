@@ -1,4 +1,4 @@
-# V7 Test Plan
+# V8 Test Plan
 
 ## Android unit tests
 - Intent aliases: WhatsApp, Telegram, YouTube, Camera, Settings

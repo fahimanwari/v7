@@ -1,4 +1,4 @@
-# Offline Wake Word — sherpa-onnx integration (V7 status)
+# Offline Wake Word — sherpa-onnx integration (V8 status)
 
 The service source captures Android `AudioRecord` at 16 kHz mono PCM in a microphone foreground service. It does not yet load sherpa-onnx or detect a keyword. Add the sherpa-onnx Android runtime/native libraries and connect `KeywordSpotter` to the audio frame loop before describing wake-word detection as implemented.
 

@@ -3,7 +3,7 @@ import httpx
 from fastapi import FastAPI, HTTPException, Header
 from pydantic import BaseModel, Field
 
-app = FastAPI(title="Fahim Assistant Secure AI Gateway", version="7.0.0")
+app = FastAPI(title="Fahim Assistant Secure AI Gateway", version="8.0.0")
 XAI_URL = os.getenv("XAI_BASE_URL", "https://api.x.ai/v1/chat/completions")
 XAI_MODEL = os.getenv("XAI_MODEL", "grok-2-latest")
 
@@ -15,7 +15,7 @@ class ChatResponse(BaseModel):
 
 @app.get("/health")
 async def health():
-    return {"status": "ok", "version": "7.0.0"}
+    return {"status": "ok", "version": "8.0.0"}
 
 @app.post("/v1/chat", response_model=ChatResponse)
 async def chat(payload: ChatRequest, authorization: str | None = Header(default=None)):

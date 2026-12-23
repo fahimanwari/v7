@@ -22,7 +22,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             MaterialTheme {
                 val state by vm.state.collectAsStateWithLifecycle()
-                Scaffold(topBar = { TopAppBar(title = { Text("Fahim Assistant V7") }) }) { padding ->
+                Scaffold(topBar = { TopAppBar(title = { Text("Fahim Assistant V8") }) }) { padding ->
                     Column(Modifier.fillMaxSize().padding(padding).padding(16.dp)) {
                         Text("وضعیت: ${state.status}", style=MaterialTheme.typography.labelMedium)
                         Spacer(Modifier.height(8.dp))
